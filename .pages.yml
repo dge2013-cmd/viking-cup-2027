@@ -1,0 +1,16 @@
+media:
+  input: assets/images
+  output: /assets/images
+
+content:
+  - name: event-page
+    label: Event page (HTML)
+    type: file
+    path: index.html
+    format: code
+
+  - name: calendar
+    label: Calendar file (ICS)
+    type: file
+    path: files/viking-cup-2027.ics
+    format: code
